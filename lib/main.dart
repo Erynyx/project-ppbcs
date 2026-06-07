@@ -19,7 +19,8 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Firebase Demo',
+      debugShowCheckedModeBanner: false, // 
+      title: 'Aplikasi Keuangan',
       theme: ThemeData(
         primarySwatch: Colors.blue,
       ),
